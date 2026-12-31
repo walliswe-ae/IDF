@@ -6885,7 +6885,7 @@ focus_tree = {
 		relative_position_id = ROM_strengthen_the_sentinels
 		prerequisite = { focus = ROM_strengthen_the_sentinels }
 		mutually_exclusive = { focus = ROM_strengthen_german_relations }
-		x = -3
+		x = -4
 		y = 2
 		cost = 5
 		
@@ -6899,10 +6899,6 @@ focus_tree = {
 				factor = 100
 				has_game_rule = { rule = ROM_ai_behavior option = DEMOCRATIC }
 			}
-		}
-
-		allow_branch = { 
-			always = no
 		}
 
 		completion_reward = {
@@ -7183,8 +7179,8 @@ focus_tree = {
 		icon = GFX_focus_ROM_bulwark_of_monarchism
 		
 		relative_position_id = ROM_the_bucharest_security_convention
-		x = 2
-		y = 1
+		x = 1
+		y = 2
 		
 		cost = 5
 		
@@ -7232,8 +7228,8 @@ focus_tree = {
 		icon = GFX_focus_ROM_arsenal_of_the_crown
 		
 		relative_position_id = ROM_the_bucharest_security_convention
-		x = 0
-		y = 1
+		x = -1
+		y = 2
 		
 		cost = 10
 		
@@ -7280,8 +7276,8 @@ focus_tree = {
 		icon = GFX_focus_ROM_strike_at_the_radicals
 		
 		relative_position_id = ROM_the_bucharest_security_convention
-		x = 0
-		y = 2
+		x = -1
+		y = 4
 		
 		cost = 10
 		
@@ -7397,7 +7393,7 @@ focus_tree = {
 		prerequisite = {
 			focus = ROM_align_with_germany
 		}
-		x = -2
+		x = -3
 		y = 1
 
 		cost = 5
@@ -7530,7 +7526,7 @@ focus_tree = {
 		prerequisite = { focus = ROM_limited_intervention focus = ROM_aggressive_diplomacy }
 		mutually_exclusive = { focus = ROM_maintain_regional_stability }
 		relative_position_id = ROM_limited_intervention
-		x = 4
+		x = 3
 		y = 1
 
 		cost = 5
@@ -7757,7 +7753,7 @@ focus_tree = {
 		icon = GFX_focus_generic_befriend_greece
 
 		relative_position_id = ROM_invite_bulgaria_into_the_pact
-		x = -1
+		x = -2
 		y = 1
 
 		cost = 5
@@ -7817,7 +7813,7 @@ focus_tree = {
 		icon = GFX_focus_generic_befriend_turkey
 
 		relative_position_id = ROM_invite_bulgaria_into_the_pact
-		x = 1
+		x = 0
 		y = 1
 
 		cost = 5
@@ -8097,7 +8093,7 @@ focus_tree = {
 		prerequisite = { focus = ROM_maintain_regional_stability focus = ROM_dominance_over_the_balkans }
 		mutually_exclusive = { focus = ROM_prevent_a_resurgent_hungary }
 		relative_position_id = ROM_maintain_regional_stability
-		x = 4
+		x = 3
 		y = 1
 
 		cost = 5
@@ -8299,7 +8295,7 @@ focus_tree = {
 		cost = 10
 
 		relative_position_id = ROM_the_bucharest_security_convention
-		x = -2
+		x = -3
 		y = 1
 
 		offset = {
@@ -8409,7 +8405,7 @@ focus_tree = {
 
 		prerequisite = { focus = ROM_reaffirm_the_little_entente focus = ROM_align_with_germany }
 		relative_position_id = ROM_reaffirm_the_little_entente
-		x = 2
+		x = 1
 		y = 1
 
 		cost = 5
