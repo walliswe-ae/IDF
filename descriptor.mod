@@ -1,5 +1,4 @@
-  
-  version="1.20.2"
+version="1.20.2"
 tags={
 	"Alternative History"
 	"Balance"
