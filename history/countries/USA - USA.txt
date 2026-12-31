@@ -86,7 +86,7 @@ set_technology = {
 	engine_tech_1 = 1
 }
 
-set_grand_doctrine = superior_firepower
+set_grand_doctrine = grand_battleplan
 set_grand_doctrine = new_base_strike
 
 add_breakthrough_progress = {
