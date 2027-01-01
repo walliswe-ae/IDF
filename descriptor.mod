@@ -1,5 +1,4 @@
-  
-  version="1.20.2"
+version="1.20.2"
 replace_path="map/strategicregions"
 tags={
 	"Alternative History"
