@@ -378,7 +378,7 @@ if = {
 	}
 }
 
-set_grand_doctrine = superior_firepower
+set_grand_doctrine = grand_battleplan
 set_grand_doctrine = new_base_strike
 set_grand_doctrine = new_strategic_destruction
 
