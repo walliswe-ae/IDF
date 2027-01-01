@@ -6885,7 +6885,7 @@ focus_tree = {
 		relative_position_id = ROM_strengthen_the_sentinels
 		prerequisite = { focus = ROM_strengthen_the_sentinels }
 		mutually_exclusive = { focus = ROM_strengthen_german_relations }
-		x = -4
+		x = -6
 		y = 2
 		cost = 5
 		
@@ -7393,7 +7393,7 @@ focus_tree = {
 		prerequisite = {
 			focus = ROM_align_with_germany
 		}
-		x = -3
+		x = -4
 		y = 1
 
 		cost = 5
@@ -7555,7 +7555,7 @@ focus_tree = {
 		mutually_exclusive = { focus = ROM_repair_relations_with_hungary }
 
 		relative_position_id = ROM_dominance_over_the_balkans
-		x = -3
+		x = -6
 		y = 1
 
 		cost = 10
@@ -7631,7 +7631,7 @@ focus_tree = {
 		#mutually_exclusive = { focus = ROM_pressure_bulgaria }
 		prerequisite = { focus = ROM_dominance_over_the_balkans }
 		relative_position_id = ROM_dominance_over_the_balkans
-		x = 0
+		x = -2
 		y = 2
 		cost = 10
 
@@ -7753,7 +7753,7 @@ focus_tree = {
 		icon = GFX_focus_generic_befriend_greece
 
 		relative_position_id = ROM_invite_bulgaria_into_the_pact
-		x = -2
+		x = -5
 		y = 1
 
 		cost = 5
@@ -7813,7 +7813,7 @@ focus_tree = {
 		icon = GFX_focus_generic_befriend_turkey
 
 		relative_position_id = ROM_invite_bulgaria_into_the_pact
-		x = 0
+		x = -3
 		y = 1
 
 		cost = 5
@@ -8093,7 +8093,7 @@ focus_tree = {
 		prerequisite = { focus = ROM_maintain_regional_stability focus = ROM_dominance_over_the_balkans }
 		mutually_exclusive = { focus = ROM_prevent_a_resurgent_hungary }
 		relative_position_id = ROM_maintain_regional_stability
-		x = 3
+		x = 0
 		y = 1
 
 		cost = 5
@@ -8405,7 +8405,7 @@ focus_tree = {
 
 		prerequisite = { focus = ROM_reaffirm_the_little_entente focus = ROM_align_with_germany }
 		relative_position_id = ROM_reaffirm_the_little_entente
-		x = 1
+		x = -1
 		y = 1
 
 		cost = 5
