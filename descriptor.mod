@@ -1,5 +1,6 @@
   
   version="1.20.2"
+replace_path="map/strategicregions"
 tags={
 	"Alternative History"
 	"Balance"

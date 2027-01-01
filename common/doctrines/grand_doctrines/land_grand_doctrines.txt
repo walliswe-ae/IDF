@@ -126,6 +126,15 @@ superior_firepower = {
     name = GRAND_DOCTRINE_SUPERIOR_FIREPOWER
     description = GRAND_DOCTRINE_SUPERIOR_FIREPOWER_DESC
     icon = GFX_doctrine_superior_firepower_medium
+
+    visible = {
+       OR = {
+          has_government = fascism 
+          has_government = communism
+          has_government = neutrality
+       }
+    }
+
     available = {
         always = yes
     }
