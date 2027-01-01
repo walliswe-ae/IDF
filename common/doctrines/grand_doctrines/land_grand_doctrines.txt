@@ -130,7 +130,6 @@ superior_firepower = {
     visible = {
        OR = {
           has_government = fascism 
-          has_government = communism
           has_government = neutrality
        }
     }
