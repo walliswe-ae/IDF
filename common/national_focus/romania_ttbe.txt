@@ -7970,10 +7970,7 @@ focus_tree = {
 		}
 
 		available = {
-			is_subject = no
-			NOT = {
-				is_ally_with = ITA
-			}
+			always = yes
 		}
 
 		ai_will_do = {
